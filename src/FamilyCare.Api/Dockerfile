@@ -38,7 +38,7 @@ RUN dotnet publish "FamilyCare.Api.csproj" \
     /p:UseAppHost=false
 
 # --- Stage 2: Runtime ----------------------------------------
-FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS runtime
+FROM mcr.microsoft.com/dotnet/aspnet:11.0 AS runtime
 WORKDIR /app
 
 # Create a non-root user (security best practice)
