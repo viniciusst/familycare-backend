@@ -3,7 +3,7 @@
 # ============================================================
 
 # --- Stage 1: Build & Restore --------------------------------
-FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS build
 WORKDIR /src
 
 # Copy csproj, sln, and Directory.*.props first to leverage Docker layer cache
